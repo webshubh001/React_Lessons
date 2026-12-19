@@ -1,0 +1,40 @@
+*{
+  margin: 5px;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  color: #0d0c0c;
+}
+.parent{
+  padding: 20px;
+  display: flex;
+flex-wrap: wrap;
+flex-direction: row;
+}
+
+.card{
+  width: 300px;
+  padding: 20px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  background-color: #706e6e;
+}
+.btn{
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
