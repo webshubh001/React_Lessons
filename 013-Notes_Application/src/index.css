@@ -1,0 +1,15 @@
+@import "tailwindcss";
+body{
+  background-color: #b0bec5;
+  color: #455a64;
+}
+.notes::-webkit-scrollbar {
+  display: none;
+}
+textarea {
+  scrollbar-width: none; /* Firefox */
+}
+
+textarea::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
